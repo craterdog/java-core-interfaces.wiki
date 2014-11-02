@@ -1,5 +1,5 @@
 # Java Core Interfaces
-This project contains a set of Java core interfaces that can be used to augment the common Object methods and basic language interfaces.
+This project contains a set of Java core interfaces that can be used to augment the common `java.lang.Object` methods and basic language interfaces.
 
 ## Table of Contents
  * [Release Notes](#release-notes)
