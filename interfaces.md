@@ -2,6 +2,8 @@ The following UML diagram shows a high-level overview of the java core interface
 
 ![Java Core Interfaces](https://github.com/craterdog/java-core-interfaces/blob/master/docs/images/InterfacesOverview.png)
 
+ For a more detailed view of the model, click [here](https://raw.githubusercontent.com/craterdog/java-core-interfaces/master/docs/images/Interfaces.png).
+
 #### `Composite`
 This interface allows all collections to be turned into canonically formatted strings that handle nesting correctly. It defines the following methods:
  * `String toString()`
