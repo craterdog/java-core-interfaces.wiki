@@ -2,7 +2,7 @@ This page provides simple coding examples for each of the core interfaces:
  * [Composite](#composite)
  * [Sequential](#sequential)
 
-#### Composite
+### Composite
 Here is some simple example code implementing parts of the `Composite` interface:
 ```java
     @Override
@@ -56,7 +56,7 @@ Here is some simple example code implementing parts of the `Composite` interface
     }
 ```
 
-#### Sequential
+### Sequential
 Here is some simple example code implementing parts of the `Sequential<E>` interface:
 ```java
     @Override
