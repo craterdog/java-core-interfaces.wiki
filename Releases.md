@@ -1,4 +1,4 @@
-## Release 3.1 (December 2014)
+### Release 3.1 (December 2014)
 
 #### Quick Links
  * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-core-interfaces%7C3.1%7Cjar)
@@ -10,7 +10,7 @@ The interfaces were tweaked slightly to make them easier to read and use. The fo
  * The `Sequential.toArray(E[] array)` signature was change to return an array rather than having to pass in an array.
  * The `Object.toString()` method signature was added to the `Composite` interface.
 
-## Release 3.0 (October 2014)
+### Release 3.0 (October 2014)
 
 #### Quick Links
  * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-core-interfaces%7C3.0%7Cjar)
