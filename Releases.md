@@ -1,3 +1,12 @@
+### Release 3.2 (January 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-core-interfaces%7C3.2%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-core-interfaces/3.2/index.html)
+
+#### Summary of Changes
+The only change made for this release was to update the `pom.xml` file to depend on the latest version (3.9) of the parent poms.
+
 ### Release 3.1 (December 2014)
 
 #### Quick Links
