@@ -1,3 +1,13 @@
+### Release 3.3 (August 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-core-interfaces%7C3.3%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-core-interfaces/3.3/index.html)
+
+#### Summary of Changes
+ * Updated the `pom.xml` file to depend on the latest version (3.12) of the parent poms.
+ * Added a default implementation of the isEmpty() method in the Sequential interface.
+
 ### Release 3.2 (January 2015)
 
 #### Quick Links
