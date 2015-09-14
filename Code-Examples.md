@@ -1,4 +1,4 @@
-This page provides simple coding examples for each of the core interfaces:
+This page provides simple coding examples for implementing each of the core interfaces:
  * [Composite](#composite)
  * [Sequential](#sequential)
 
@@ -62,7 +62,7 @@ Here is some simple example code implementing parts of the `Sequential<E>` inter
     @Override
     public boolean isEmpty() {
         logger.entry();
-        boolean result = getNumberOfElements() == 0;
+        boolean result = getSize() == 0;
         logger.exit(result);
         return result;
     }
@@ -72,15 +72,15 @@ Here is some simple example code implementing parts of the `Sequential<E>` inter
     public E[] toArray() {
         logger.entry();
         E[] array = (E[]) new Object[0];  // OK to use type Object array since it is empty
-        int size = this.getNumberOfElements();
+        int size = this.getSize();
         if (size > 0) {
             // Requires a TOTAL HACK since we cannot instantiate a parameterized array explicitly!
-            Iterator<E> iterator = createDefaultIterator();
-            E template = iterator.getNextElement();  // we know there must be at least one element
+            Iterator<E> iterator = createIterator();
+            E template = iterator.getNext();  // we know there must be at least one element
             array = (E[]) Array.newInstance(template.getClass(), size);
             array[0] = template;  // copy in the first element
             for (int index = 1; index < size; index++) {
-                array[index] = iterator.getNextElement();  // copy the rest of the elements
+                array[index] = iterator.getNext();  // copy the rest of the elements
             }
         }
         logger.exit(array);
