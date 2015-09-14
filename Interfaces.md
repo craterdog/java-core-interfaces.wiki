@@ -2,7 +2,7 @@ The following UML diagram shows a high-level overview of the java core interface
 
 ![Java Core Interfaces](https://github.com/craterdog/java-core-interfaces/blob/master/docs/images/InterfacesOverview.png)
 
- For a more detailed view of the model, click [here](https://github.com/craterdog/java-core-interfaces/blob/master/docs/images/Interfaces.png).
+ For a more detailed view of the model, click [here](https://raw.githubusercontent.com/craterdog/java-core-interfaces/master/docs/images/Interfaces.png).
 
 #### `Primitive<T>`
 This parameterized abstract class provides default implementations for most of the canonical `java.lang.Object` methods. It is designed to be the superclass for primitive immutable object classes. It defines the following methods:
