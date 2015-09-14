@@ -9,6 +9,8 @@
    * [Contributing to the Project](https://github.com/craterdog/java-core-interfaces/wiki/getting-started#contributing-to-the-project)
 
  * [Interfaces](https://github.com/craterdog/java-core-interfaces/wiki/interfaces)
+   * [`Primitive<T>`](https://github.com/craterdog/java-core-interfaces/wiki/interfaces#primitivet)
    * [`Composite`](https://github.com/craterdog/java-core-interfaces/wiki/interfaces#composite)
    * [`Sequential<E>`](https://github.com/craterdog/java-core-interfaces/wiki/interfaces#sequentiale)
-
+   * [`Iterator<E>`](https://github.com/craterdog/java-core-interfaces/wiki/interfaces#iteratore)
+   * [`Manipulator<E>`](https://github.com/craterdog/java-core-interfaces/wiki/interfaces#manipulatore)
