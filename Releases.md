@@ -1,3 +1,12 @@
+### Release 3.6 (November 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-core-interfaces%7C3.6%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-core-interfaces/3.6/index.html)
+
+#### Summary of Changes
+ * Updated parent pom dependencies to version 3.17.
+
 ### Release 3.5 (September 2015)
 
 #### Quick Links
@@ -7,6 +16,7 @@
 #### Summary of Changes
  * Added a `Primitive` abstract class that can be used to jump-start primitive immutable classes.
  * Moved the `Iterator` and `Manipulator` abstract classes from the _java-collection-framework_ to this project and more tightly integrated them with the `Sequential` interface.
+ * Added a default implementation for the iterator() method to the `Sequential` interface.
 
 ### Release 3.3 (August 2015)
 
