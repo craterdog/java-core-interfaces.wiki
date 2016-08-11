@@ -1,3 +1,14 @@
+### Release 3.7 (August 2016)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-core-interfaces%7C3.7%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-core-interfaces/3.7/index.html)
+
+#### Summary of Changes
+ * Relaxed the final constraint on the Iterator.remove() method so that ListIterator can implement it.
+ * Added an emptyCopy() method to the Sequential interface so abstract methods have a way to create new concrete empty copies of themselves.
+ * Changed Composite from an interface into an abstract class and had it define the copy() method.
+
 ### Release 3.6 (November 2015)
 
 #### Quick Links
