@@ -1,7 +1,18 @@
+### Release 3.9 (June 2021)
+
+#### Quick Links
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-core-interfaces~3.9)
+ * [Java Docs](https://craterdog.github.io/java-core-interfaces/3.9/index.html)
+
+#### Summary of Changes
+The following summarizes the changes in this release:
+ * Updated all dependencies to the latest stable versions.
+ * No changes to the API or functionality of the package.
+
 ### Release 3.8 (August 2016)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-core-interfaces%7C3.8%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-core-interfaces~3.8)
  * [Java Docs](https://craterdog.github.io/java-core-interfaces/3.8/index.html)
 
 #### Summary of Changes
@@ -12,7 +23,7 @@
 ### Release 3.6 (November 2015)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-core-interfaces%7C3.6%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-core-interfaces~3.6)
  * [Java Docs](https://craterdog.github.io/java-core-interfaces/3.6/index.html)
 
 #### Summary of Changes
@@ -21,7 +32,7 @@
 ### Release 3.5 (September 2015)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-core-interfaces%7C3.5%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-core-interfaces~3.5)
  * [Java Docs](https://craterdog.github.io/java-core-interfaces/3.5/index.html)
 
 #### Summary of Changes
@@ -32,7 +43,7 @@
 ### Release 3.3 (August 2015)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-core-interfaces%7C3.3%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-core-interfaces~3.3)
  * [Java Docs](https://craterdog.github.io/java-core-interfaces/3.3/index.html)
 
 #### Summary of Changes
@@ -42,7 +53,7 @@
 ### Release 3.2 (January 2015)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-core-interfaces%7C3.2%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-core-interfaces~3.2)
  * [Java Docs](https://craterdog.github.io/java-core-interfaces/3.2/index.html)
 
 #### Summary of Changes
@@ -51,7 +62,7 @@ The only change made for this release was to update the `pom.xml` file to depend
 ### Release 3.1 (December 2014)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-core-interfaces%7C3.1%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-core-interfaces~3.1)
  * [Java Docs](https://craterdog.github.io/java-core-interfaces/3.1/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-core-interfaces/issues?q=milestone%3A%22December+2014%22)
 
@@ -63,7 +74,7 @@ The interfaces were tweaked slightly to make them easier to read and use. The fo
 ### Release 3.0 (October 2014)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-core-interfaces%7C3.0%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-core-interfaces~3.0)
  * [Java Docs](https://craterdog.github.io/java-core-interfaces/3.0/index.html)
 
 #### Summary of Changes
