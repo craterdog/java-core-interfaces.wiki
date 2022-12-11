@@ -1,5 +1,7 @@
 ![Java Core Interfaces](https://github.com/craterdog/java-core-interfaces/raw/master/docs/images/AppleCore.jpg)
 
+# THIS REPOSITORY HAS BEEN ARCHIVED AND IS NO LONGER SUPPORTED
+
 ### Java Core Interfaces
 This project contains a set of Java core interfaces that can be used to augment the common `java.lang.Object` methods and basic language interfaces.
 
